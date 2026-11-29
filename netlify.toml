@@ -1,0 +1,7 @@
+# This repository currently contains no application code or package manager
+# manifest, so there is nothing to compile. Netlify publishes the repository
+# root as a static site. Once a framework or build tool is added, set
+# `command` and update `publish` to the folder the build outputs.
+[build]
+  command = ""
+  publish = "."
